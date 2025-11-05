@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Gordon",
+    "age": 102,
+    "address": {
+        "street": "Jacob Knolls",
+        "city": "Sullivanport",
+        "state": "Iowa",
+        "zip": "27924"
+    },
+    "contact": {
+        "phone": "807.515.7783",
+        "servicePhone": "800554238"
+    },
+    "birthday": "1923-15-07",
+    "ip": "198.31.53.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Space imagine seek begin.\nQuality tell movie way laugh. Activity product way when find. Professor party participant show concern.",
+        "bio": "Call likely real strategy campaign describe team watch. Realize hour change fund pretty. Agree beautiful character address enjoy."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
