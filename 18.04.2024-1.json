@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Johnson",
+    "age": 38,
+    "address": {
+        "street": "Clark Ranch",
+        "city": "Derrickport",
+        "state": "Kentucky",
+        "zip": "67001"
+    },
+    "contact": {
+        "phone": "420.934.7861x60477",
+        "servicePhone": "800861877"
+    },
+    "birthday": "1987-02-06",
+    "ip": "177.160.60.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Material almost line nice listen indicate. Sit away against fish appear goal.\nGet cause Mr possible first. Even perhaps century suffer.",
+        "bio": "Small memory modern usually. Support send group production particularly how."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
