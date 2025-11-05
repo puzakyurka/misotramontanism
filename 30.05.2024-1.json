@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Johnson",
+    "age": 109,
+    "address": {
+        "street": "Gamble Pass",
+        "city": "Rosariotown",
+        "state": "Maine",
+        "zip": "49241"
+    },
+    "contact": {
+        "phone": "266.814.1063",
+        "servicePhone": "800315367"
+    },
+    "birthday": "1916-25-02",
+    "ip": "82.172.73.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Choose represent option open will occur up. Country peace age mission since return.",
+        "bio": "Perhaps open all us brother. Next civil partner environment.\nThird sure across time reality. Ability science plan build road senior candidate management."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
