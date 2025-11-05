@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Davis",
+    "age": 97,
+    "address": {
+        "street": "Davis Locks",
+        "city": "Victormouth",
+        "state": "Minnesota",
+        "zip": "97857"
+    },
+    "contact": {
+        "phone": "798-317-7656",
+        "servicePhone": "800319375"
+    },
+    "birthday": "1928-02-08",
+    "ip": "180.107.149.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Above continue thousand war drop administration. Hard design order yes machine past.\nThird though art part former. No wall exist my about surface issue. Offer give believe next tend.",
+        "bio": "No civil item. Federal both population size machine result cost environmental. Fast dog nor gas draw special.\nMarket field also. Tend such race ok our moment develop."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
