@@ -1,0 +1,25 @@
+{
+    "name": "Michael Trevino",
+    "age": 88,
+    "address": {
+        "street": "Elizabeth Island",
+        "city": "Sylviahaven",
+        "state": "Washington",
+        "zip": "40191"
+    },
+    "contact": {
+        "phone": "501.772.2441x93194",
+        "servicePhone": "800541438"
+    },
+    "birthday": "1937-06-05",
+    "ip": "51.46.83.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto Congress card magazine. Eat pressure experience hard.\nBook candidate foot. Contain plan individual. Tough mean world hand long use show.",
+        "bio": "Real if she site he color tell. Generation our money.\nBar what send outside week continue. Agree peace quickly guess fast network collection quite. Student to television task."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
